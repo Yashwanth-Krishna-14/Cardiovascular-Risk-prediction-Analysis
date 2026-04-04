@@ -60,7 +60,7 @@ This project uses the **UCI Cleveland Heart Disease Dataset**.
 
 - **Source:** UCI Machine Learning Repository  
 - **Dataset Name:** Heart Disease (Cleveland)  
-- **URL:** https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data  
+ 
 
 The dataset contains clinical and diagnostic attributes used to classify whether a patient has cardiovascular disease.
 
