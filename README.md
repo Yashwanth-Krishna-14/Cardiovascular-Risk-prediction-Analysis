@@ -52,7 +52,8 @@ cv_risk_tool/
     ├── sidebar.py          # Patient input form
     ├── dashboard.py        # Model comparison dashboard
     └── predict.py          # Patient prediction page
----
+
+```bash
 ## 📂 Dataset Information
 
 This project uses the **UCI Cleveland Heart Disease Dataset**.
